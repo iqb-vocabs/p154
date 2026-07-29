@@ -8,7 +8,7 @@ Creator: IQB - Institut zur Qualitätsentwicklung im Bildungswesen
 
 ## Profil "IQB Englisch Sek I 2003/2004 - Aufgabe"
 
-ID of profile: [https://raw.githubusercontent.com/iqb-vocabs/p154/master/unit.json](https://raw.githubusercontent.com/iqb-vocabs/p154/master/unit.json)
+ID of profile: [https://w3id.org/iqb/p154/unit/](https://w3id.org/iqb/p154/unit/)
 
 ### Stimulus
 
@@ -46,7 +46,7 @@ ID of profile: [https://raw.githubusercontent.com/iqb-vocabs/p154/master/unit.js
 
 ## Profil "IQB Englisch Sek I 2003/2004 - Item"
 
-ID of profile: [https://raw.githubusercontent.com/iqb-vocabs/p154/master/item.json](https://raw.githubusercontent.com/iqb-vocabs/p154/master/item.json)
+ID of profile: [https://w3id.org/iqb/p154/item/](https://w3id.org/iqb/p154/item/)
 
 | Name/Label | Typ | Parameter | ID Profil-Eintrag |
 | :--- | :---: | :--- | :---: |
