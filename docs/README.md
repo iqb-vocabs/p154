@@ -1,6 +1,6 @@
 # Metadatenprofile für Testaufgaben: Englisch Sek I 2003/2004
 
-ID of profile-store: `afen1`
+ID of profile-store: `[afen1](afen1)`
 
 Creator: IQB - Institut zur Qualitätsentwicklung im Bildungswesen
 
@@ -8,7 +8,7 @@ Creator: IQB - Institut zur Qualitätsentwicklung im Bildungswesen
 
 ## Profil "IQB Englisch Sek I 2003/2004 - Aufgabe"
 
-ID of profile: `https://w3id.org/iqb/p154/unit/`
+ID of profile: [https://w3id.org/iqb/p154/unit/](https://w3id.org/iqb/p154/unit/)
 
 ### Stimulus
 
@@ -46,7 +46,7 @@ ID of profile: `https://w3id.org/iqb/p154/unit/`
 
 ## Profil "IQB Englisch Sek I 2003/2004 - Item"
 
-ID of profile: `https://w3id.org/iqb/p154/item/`
+ID of profile: [https://w3id.org/iqb/p154/item/](https://w3id.org/iqb/p154/item/)
 
 | Name/Label | Typ | Parameter | ID Profil-Eintrag |
 | :--- | :---: | :--- | :---: |
